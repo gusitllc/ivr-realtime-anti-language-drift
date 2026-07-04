@@ -1,0 +1,13 @@
+{
+  "name": "ivr-realtime-anti-language-drift",
+  "description": "Defensive publication: preserve a caller-selected language across an IVR-to-realtime-LLM handoff by injecting an imperative single-language session instruction that overrides history-language mirroring",
+  "topics": [
+    "defensive-publication",
+    "prior-art",
+    "voice",
+    "realtime",
+    "i18n"
+  ],
+  "visibility": "public",
+  "homepage": ""
+}

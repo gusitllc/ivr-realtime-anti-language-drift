@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you reference this defensive publication, please cite it as below."
+title: "IVR-to-Realtime Anti-Language-Drift Session-Instruction Injection"
+abstract: >-
+  Defensive publication: preserve a caller-selected language across an IVR-to-realtime-LLM handoff by injecting an imperative single-language session instruction that overrides history-language mirroring. Published 2026-06-26 to establish dated public prior art.
+type: report
+authors:
+  - family-names: "Assuncao"
+    given-names: "Gustavo"
+    affiliation: "Gus IT LLC (Florida, USA)"
+version: "1.0"
+date-released: "2026-06-26"
+license: AGPL-3.0-or-later
+keywords:
+  - defensive-publication
+  - prior-art
+  - voice
+  - realtime
+  - i18n
+repository-code: "https://github.com/gusitllc/ivr-realtime-anti-language-drift"

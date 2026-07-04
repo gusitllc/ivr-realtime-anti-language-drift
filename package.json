@@ -1,0 +1,12 @@
+{
+  "name": "ivr-realtime-anti-language-drift",
+  "version": "1.0.0",
+  "description": "Defensive-publication reference implementation of IVR-to-realtime anti-language-drift session-instruction injection.",
+  "type": "commonjs",
+  "license": "AGPL-3.0-or-later",
+  "author": "Gustavo Assuncao, PhD (Gus IT LLC)",
+  "private": false,
+  "scripts": {
+    "selfcheck": "node src/example.js"
+  }
+}
